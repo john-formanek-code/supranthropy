@@ -18,60 +18,60 @@ Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the 
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-I.1 | [*The Supranthropic Manifesto*](01-foundational-works/the-supranthropic-manifesto.pdf) | Manifesto | 19 |
-| CS-I.2 | [*On Meaning Without Irreplaceability*](01-foundational-works/on-meaning-without-irreplaceability.pdf) | Essay | 13 |
-| CS-I.3 | [*The Foundations of Supranthropy*](01-foundational-works/the-foundations-of-supranthropy.pdf) | Book | 50 |
-| CS-I.4 | [*The Supranthropic Lexicon*](01-foundational-works/the-supranthropic-lexicon.pdf) | Reference | 21 |
-| CS-I.5 | [*A Defence of Supranthropy*](01-foundational-works/a-defence-of-supranthropy.pdf) | Treatise | 24 |
+| CS-I.1 | [*The Supranthropic Manifesto*](01-foundational-works/the-supranthropic-manifesto.pdf) | Manifesto | 14 |
+| CS-I.2 | [*On Meaning Without Irreplaceability*](01-foundational-works/on-meaning-without-irreplaceability.pdf) | Essay | 12 |
+| CS-I.3 | [*The Foundations of Supranthropy*](01-foundational-works/the-foundations-of-supranthropy.pdf) | Book | 37 |
+| CS-I.4 | [*The Supranthropic Lexicon*](01-foundational-works/the-supranthropic-lexicon.pdf) | Reference | 18 |
+| CS-I.5 | [*A Defence of Supranthropy*](01-foundational-works/a-defence-of-supranthropy.pdf) | Treatise | 14 |
 
 ### II. Existential Philosophy
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-II.1 | [*The Unwinnable Rival*](02-existential-philosophy/the-unwinnable-rival.pdf) | Treatise | 26 |
+| CS-II.1 | [*The Unwinnable Rival*](02-existential-philosophy/the-unwinnable-rival.pdf) | Treatise | 16 |
 | CS-II.2 | [*The Hollow Milestone*](02-existential-philosophy/the-hollow-milestone.pdf) | Essay | 9 |
-| CS-II.3 | [*The Last Human*](02-existential-philosophy/the-last-human.pdf) | Essay | 8 |
-| CS-II.4 | [*Man After His Own Exceptionalism*](02-existential-philosophy/man-after-his-own-exceptionalism.pdf) | Treatise | 19 |
+| CS-II.3 | [*The Last Human*](02-existential-philosophy/the-last-human.pdf) | Essay | 7 |
+| CS-II.4 | [*Man After His Own Exceptionalism*](02-existential-philosophy/man-after-his-own-exceptionalism.pdf) | Treatise | 11 |
 
 ### III. Power and Supremacy
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-III.1 | [*Dialectics of Endless Supremacy*](03-power-and-supremacy/dialectics-of-endless-supremacy.pdf) | Treatise | 24 |
-| CS-III.2 | [*The Last Dominion*](03-power-and-supremacy/the-last-dominion.pdf) | Treatise | 22 |
-| CS-III.3 | [*Anatomy of the Will to Rule*](03-power-and-supremacy/anatomy-of-the-will-to-rule.pdf) | Treatise | 20 |
+| CS-III.1 | [*Dialectics of Endless Supremacy*](03-power-and-supremacy/dialectics-of-endless-supremacy.pdf) | Treatise | 17 |
+| CS-III.2 | [*The Last Dominion*](03-power-and-supremacy/the-last-dominion.pdf) | Treatise | 14 |
+| CS-III.3 | [*Anatomy of the Will to Rule*](03-power-and-supremacy/anatomy-of-the-will-to-rule.pdf) | Treatise | 12 |
 | CS-III.4 | [*Dominion and Polity*](03-power-and-supremacy/dominion-and-polity.pdf) | Paper | 5 |
 
 ### IV. Authorship and Realization
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-IV.1 | [*The Paradox of Mediated Greatness*](04-authorship-and-realization/the-paradox-of-mediated-greatness.pdf) | Paper | 8 |
+| CS-IV.1 | [*The Paradox of Mediated Greatness*](04-authorship-and-realization/the-paradox-of-mediated-greatness.pdf) | Paper | 7 |
 | CS-IV.2 | [*The Paradox of Delegated Resistance*](04-authorship-and-realization/the-paradox-of-delegated-resistance.pdf) | Paper | 7 |
-| CS-IV.3 | [*Authorship in the Age of Artificial Intelligence*](04-authorship-and-realization/authorship-in-the-age-of-artificial-intelligence.pdf) | Treatise | 21 |
-| CS-IV.4 | [*To Achieve Is Not to Become*](04-authorship-and-realization/to-achieve-is-not-to-become.pdf) | Essay | 7 |
+| CS-IV.3 | [*Authorship in the Age of Artificial Intelligence*](04-authorship-and-realization/authorship-in-the-age-of-artificial-intelligence.pdf) | Treatise | 12 |
+| CS-IV.4 | [*To Achieve Is Not to Become*](04-authorship-and-realization/to-achieve-is-not-to-become.pdf) | Essay | 6 |
 | CS-IV.5 | [*The Hand of AGI*](04-authorship-and-realization/the-hand-of-agi.pdf) | Essay | 7 |
 
 ### V. Human Transcendence
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-V.1 | [*The Higher Human*](05-human-transcendence/the-higher-human.pdf) | Treatise | 19 |
-| CS-V.2 | [*Beyond the Given Human*](05-human-transcendence/beyond-the-given-human.pdf) | Treatise | 18 |
+| CS-V.1 | [*The Higher Human*](05-human-transcendence/the-higher-human.pdf) | Treatise | 10 |
+| CS-V.2 | [*Beyond the Given Human*](05-human-transcendence/beyond-the-given-human.pdf) | Treatise | 11 |
 | CS-V.3 | [*On Defeat and Transformation*](05-human-transcendence/on-defeat-and-transformation.pdf) | Essay | 8 |
 
 ### VI. Literary and Artistic Works
 
 | | Title | Form | Pages |
 | --- | --- | --- | --- |
-| CS-VI.1 | [*Fragments of Supranthropy: First Series*](06-literary-and-artistic-works/fragments-of-supranthropy-first-series.pdf) | Fragments | 8 |
+| CS-VI.1 | [*Fragments of Supranthropy: First Series*](06-literary-and-artistic-works/fragments-of-supranthropy-first-series.pdf) | Fragments | 7 |
 | CS-VI.3 | [*Dialogues with the Rival*](06-literary-and-artistic-works/dialogues-with-the-rival.pdf) | Dialogues | 6 |
-| CS-VI.4 | [*The Empty Summit*](06-literary-and-artistic-works/the-empty-summit.pdf) | Scenes | 5 |
-| CS-VI.5 | [*The Supranthropic Artistic Manifesto*](06-literary-and-artistic-works/the-supranthropic-artistic-manifesto.pdf) | Manifesto | 7 |
+| CS-VI.4 | [*The Empty Summit*](06-literary-and-artistic-works/the-empty-summit.pdf) | Scenes | 4 |
+| CS-VI.5 | [*The Supranthropic Artistic Manifesto*](06-literary-and-artistic-works/the-supranthropic-artistic-manifesto.pdf) | Manifesto | 6 |
 
 ## About these editions
 
-All works are editions 1.0, published 30 November 2026 with the founder's authorization. Several foundational questions have not been decided by the founder; the works mark them as open instead of settling them.
+All works are editions 1.0.1 of 30 November 2026, published with the founder's authorization. Edition 1.0.1 is a typographic revision of edition 1.0 of the same day, set for reading on screen; the texts are unchanged. Several foundational questions have not been decided by the founder; the works mark them as open instead of settling them.
 
 The works were drafted by Claude (Anthropic) at the founder's commission, from the founder's positions; each colophon states its provenance. That a philosophy about artificial intelligence is written with artificial intelligence is one of the school's own problems, examined in *The Paradox of Delegated Resistance*.
 
