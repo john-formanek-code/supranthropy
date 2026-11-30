@@ -1,6 +1,6 @@
 # Supranthropy
 
-**Corpus Supranthropicum**: the published works of Supranthropy (*Suprantropie*), the philosophical school founded by Jan Formánek in November 2026.
+**Corpus Supranthropicum**: the published works of Supranthropy, the philosophical school founded by Jan Formánek in November 2026.
 
 > Man is not the final form of himself.
 >
@@ -10,7 +10,7 @@ Supranthropy asks what becomes of human significance when the outcomes of human 
 
 ## Where to begin
 
-Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the systematic statement whose chapters point to the works that develop them. *The Supranthropic Lexicon* fixes the terms in English and Czech. *A Defence of Supranthropy* states the strongest objections and what they force the school to concede.
+Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the systematic statement whose chapters point to the works that develop them. *The Supranthropic Lexicon* fixes the terms of the school. *A Defence of Supranthropy* states the strongest objections and what they force the school to concede.
 
 ## The corpus
 
@@ -21,7 +21,7 @@ Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the 
 | CS-I.1 | [*The Supranthropic Manifesto*](01-foundational-works/the-supranthropic-manifesto.pdf) | Manifesto | 14 |
 | CS-I.2 | [*On Meaning Without Irreplaceability*](01-foundational-works/on-meaning-without-irreplaceability.pdf) | Essay | 12 |
 | CS-I.3 | [*The Foundations of Supranthropy*](01-foundational-works/the-foundations-of-supranthropy.pdf) | Book | 37 |
-| CS-I.4 | [*The Supranthropic Lexicon*](01-foundational-works/the-supranthropic-lexicon.pdf) | Reference | 18 |
+| CS-I.4 | [*The Supranthropic Lexicon*](01-foundational-works/the-supranthropic-lexicon.pdf) | Reference | 17 |
 | CS-I.5 | [*A Defence of Supranthropy*](01-foundational-works/a-defence-of-supranthropy.pdf) | Treatise | 14 |
 
 ### II. Existential Philosophy
@@ -71,7 +71,7 @@ Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the 
 
 ## About these editions
 
-All works are editions 1.0.1 of 30 November 2026, published with the founder's authorization. Edition 1.0.1 is a typographic revision of edition 1.0 of the same day, set for reading on screen; the texts are unchanged. Several foundational questions have not been decided by the founder; the works mark them as open instead of settling them.
+All works are editions 1.1 of 30 November 2026, published with the founder's authorization, in English only. In edition 1.1 eight works had their Czech terms translated or removed; the other seventeen are textually unchanged from edition 1.0.1, the typographic revision of edition 1.0 of the same day. Editions 1.0 and 1.0.1 are superseded. Several foundational questions have not been decided by the founder; the works mark them as open instead of settling them.
 
 The works were drafted by Claude (Anthropic) at the founder's commission, from the founder's positions; each colophon states its provenance. That a philosophy about artificial intelligence is written with artificial intelligence is one of the school's own problems, examined in *The Paradox of Delegated Resistance*.
 
