@@ -45,7 +45,7 @@ Read *The Supranthropic Manifesto*, then *The Foundations of Supranthropy*, the 
 | CS-III.2 | [*The Last Dominion*](03-power-and-supremacy/the-last-dominion.pdf) | Treatise | 34 |
 | CS-III.3 | [*Anatomy of the Will to Rule*](03-power-and-supremacy/anatomy-of-the-will-to-rule.pdf) | Treatise | 30 |
 | CS-III.4 | [*Dominion and Polity*](03-power-and-supremacy/dominion-and-polity.pdf) | Paper | 13 |
-| CS-III.5 | [*The Hierarchy of Realization*](03-power-and-supremacy/the-hierarchy-of-realization.pdf) | Treatise | 41 |
+| CS-III.5 | [*The Hierarchy of Realization*](03-power-and-supremacy/the-hierarchy-of-realization.pdf) | Treatise | 42 |
 
 ### IV. Authorship and Realization
 
@@ -92,7 +92,7 @@ Series VII is reserved for the systematic magnum opus, which waits until the sch
 
 ## About these editions
 
-All works are editions 2.0 of 30 November 2026. Edition 2.0 reconstructs the corpus on the founder's decisions, after an audit of the first edition found that its drafting had moved the founding positions towards a gentler philosophy than the founder's; the episode is examined in *The Philosophy That Betrayed Itself*. The founder approved the direction of the edition centrally and authorized its publication. The works argue for positions within that direction; approval of a direction does not establish the truth of the hypotheses developed in it, and questions the works mark as open remain open.
+The works are editions 2.0 of 30 November 2026, or 2.0.1 of 1 December 2026 where their wording was corrected and their sources verified; each colophon states its edition. Edition 2.0 reconstructs the corpus on the founder's decisions, after an audit of the first edition found that its drafting had moved the founding positions towards a gentler philosophy than the founder's; the episode is examined in *The Philosophy That Betrayed Itself*. The founder approved the direction of the edition centrally and authorized its publication. The works argue for positions within that direction; approval of a direction does not establish the truth of the hypotheses developed in it, and questions the works mark as open remain open.
 
 The works were written by Claude (Anthropic) within the founder's direction. Each colophon records six roles: who originated the problem, who set the direction, who developed the argument, who wrote the text, how the positions were approved, and who authorized publication. That a philosophy about artificial intelligence is written with artificial intelligence is one of the school's own problems, examined in *The Paradox of Delegated Resistance*.
 
